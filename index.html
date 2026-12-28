@@ -512,7 +512,7 @@
 
   // ---- Save sheet. Everything is worked out in dots, then scaled by a whole number so every dot stays square. ----
   const MAX_AREA = 60e6, MAX_EDGE = 16384, SVG_DOTS = 1e6;
-  const NOTES = { png: 'Sharp, and works everywhere.', jpg: 'For places that refuse PNG. Dots go slightly soft.', svg: 'Sharp at any size, for print and design apps.' };
+  const NOTES = { png: 'Sharp, and works everywhere.', jpg: 'For places that refuse PNG. Usually a much bigger file, and dots go slightly soft.', svg: 'Sharp at any size, for print and design apps.' };
   let crop = { x: .5, y: .5 }; // where the box sits in its spare room, 0 to 1
   const sheet = $('sheet'), frame = $('frame'), picked = name => $('choices').elements[name].value;
 
